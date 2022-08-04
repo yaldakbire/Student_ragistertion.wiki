@@ -1,0 +1,1 @@
+One of the Functionality of my project is this to show the details of users everything. like: profile picture, Id number, Address, Name & Lastname and etc.![](https://github.com/yaldakbire/Student_ragistertion/blob/main/Wiki-images/ShowProfile.JPG) 
