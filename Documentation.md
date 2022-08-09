@@ -65,6 +65,28 @@ Nonfunction  Requirement
 just the admin can access in this page and just admin
 can record the data about user. 
 
+Class Diagram.
+![](https://github.com/yaldakbire/Student_ragistertion/blob/main/Wiki-images/IMG-20220809-WA0003.jpg)![]
+
+Sequence Diagram
+![](https://github.com/yaldakbire/Student_ragistertion/blob/main/Wiki-images/IMG-20220809-WA0002.jpg)
+
+Use case Diagram
+
+![](https://github.com/yaldakbire/Student_ragistertion/blob/main/Wiki-images/IMG-20220809-WA0001.jpg)
+
+Component Diagram
+
+![](https://github.com/yaldakbire/Student_ragistertion/blob/main/Wiki-images/IMG-20220809-WA0143.jpg)
+
+Activity Diagram
+
+![](https://github.com/yaldakbire/Student_ragistertion/blob/main/Wiki-images/IMG-20220809-WA0139.jpg)
+
+
+
+
+
 
 
 
